@@ -1,0 +1,31 @@
+{
+    "name": "@epsimoai/leadgenius-hubspot",
+    "version": "1.1.0",
+    "description": "HubSpot ↔ LeadGenius Skill — Export leads from LeadGenius and import them into HubSpot with custom AI fields, schema creation, company objects, correct & idempotent primary associations, auditing, an optional LeadGenius administrator credential, and automated scripts.",
+    "main": "skills/leadgenius-hubspot/SKILL.md",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/epsimoai/leadgenius-hubspot.git"
+    },
+    "keywords": [
+        "agent-skill",
+        "hubspot",
+        "leadgenius",
+        "ai-agent",
+        "lead-import",
+        "crm",
+        "data-migration",
+        "revops"
+    ],
+    "author": "Epsimo AI",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/epsimoai/leadgenius-hubspot/issues"
+    },
+    "homepage": "https://github.com/epsimoai/leadgenius-hubspot#readme",
+    "files": [
+        "skills/",
+        "README.md",
+        "LICENSE"
+    ]
+}
