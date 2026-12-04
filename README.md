@@ -1,6 +1,6 @@
 # 🚀 LeadGenius to HubSpot High-Speed Synchronization Pipeline
 
-This repository holds the `leadgenius-hubspot` agent skill (in [`skills/leadgenius-hubspot/`](skills/leadgenius-hubspot/SKILL.md)), an add-on to [LeadGenius](https://last.leadgenius.app) that imports LeadGenius leads into HubSpot. It is maintained by Epsimo AI. The skill was formerly published as `hubspot-leadgenius`.
+This repository holds the `leadgenius-hubspot` agent skill (in [`skills/leadgenius-hubspot/`](skills/leadgenius-hubspot/SKILL.md)), an add-on to [LeadGenius](https://app.leadgenius.app) that imports LeadGenius leads into HubSpot. It is maintained by Epsimo AI. The skill was formerly published as `hubspot-leadgenius`.
 
 ## Install the agent skill
 
@@ -30,23 +30,23 @@ In the Kiro IDE you can also import the skill from GitHub with the URL `https://
 
 | Variable | Status | Where to get it |
 | --- | --- | --- |
-| `LGP_API_KEY` | Required | In the [LeadGenius app](https://last.leadgenius.app), open Settings → API, then create or copy your API key |
+| `LGP_API_KEY` | Required | In the [LeadGenius app](https://app.leadgenius.app), open Settings → API, then create or copy your API key |
 | `HUBSPOT_ACCESS_TOKEN` | Required | In HubSpot, open **Settings > Integrations > Private Apps**, create a private app with the scopes in the skill's §2, then copy its access token (see [How to obtain your HubSpot Token](#how-to-obtain-your-hubspot-token)) |
 | `HUBSPOT_API_KEY` | Required for `lg_full_to_hs.py` and `lg_api_to_hs.py` | The same HubSpot access token; these two scripts read only this name |
 | `LGP_CLIENT_ID` | Required for `lg_full_to_hs.py` and `lg_api_to_hs.py` | The LeadGenius client ID the leads belong to; these two scripts exit with an error when it is unset |
 | `LGP_ADMIN_KEY` | Optional | LeadGenius administrator credential, for LeadGenius account administrators only (former name `LGP_MASTER_KEY`, still read) |
 
-Create a LeadGenius account at https://last.leadgenius.app. You need a HubSpot account. Keep keys and tokens out of chats, prompts and commits.
+Create a LeadGenius account at https://app.leadgenius.app. You need a HubSpot account. Keep keys and tokens out of chats, prompts and commits.
 
 ### Sample prompt
 
 > Import the leads in `leads.csv` from LeadGenius into HubSpot, then create the companies and set each contact's primary company.
 
-[LeadGenius homepage](https://last.leadgenius.app)
+[LeadGenius homepage](https://app.leadgenius.app)
 
 ## About the pipeline
 
-A robust, fully-automated Python integration pipeline designed to extract highly enriched leads from the [LeadGenius Automation API](https://last.leadgenius.app) and dynamically inject them into [HubSpot CRM](https://www.hubspot.com/).
+A robust, fully-automated Python integration pipeline designed to extract highly enriched leads from the [LeadGenius Automation API](https://app.leadgenius.app) and dynamically inject them into [HubSpot CRM](https://www.hubspot.com/).
 
 This repository serves as a fully functional CLI toolkit for RevOps engineers and SDR Managers looking to replace manual CSV uploads and securely transfer rich, JSON-nested AI data attributes (scores, logic recommendations, complex company overviews, and HTML-formatted outreach emails) directly into custom CRM properties.
 

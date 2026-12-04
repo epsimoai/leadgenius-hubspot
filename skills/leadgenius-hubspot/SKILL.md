@@ -6,7 +6,7 @@ compatibility: Requires Python 3 with the requests and python-dotenv packages, a
 metadata:
   author: Epsimo AI
   version: "1.1.0"
-  homepage: https://last.leadgenius.app
+  homepage: https://app.leadgenius.app
   repository: https://github.com/epsimoai/leadgenius-hubspot
 ---
 
@@ -18,7 +18,7 @@ Formerly published as `hubspot-leadgenius`.
 
 ## Credentials
 
-- Sign up: create a LeadGenius account at https://last.leadgenius.app.
+- Sign up: create a LeadGenius account at https://app.leadgenius.app.
 - Get your LeadGenius API key: in the LeadGenius app, open Settings → API, then create or copy your API key.
 - HubSpot account: you need a HubSpot account.
 - Get your HubSpot access token: in HubSpot, open **Settings > Integrations > Private Apps**, create a private app with the scopes listed in §2, then copy its access token.
