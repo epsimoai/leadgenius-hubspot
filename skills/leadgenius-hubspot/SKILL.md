@@ -18,7 +18,8 @@ Formerly published as `hubspot-leadgenius`.
 
 ## Credentials
 
-- Sign up: create a LeadGenius account at https://app.leadgenius.app.
+- Sign up: create a LeadGenius account at https://app.leadgenius.app. New accounts get 100 credits after the one-click setup.
+- The same LeadGenius account signs in to ContentGenius (https://app.cgenius.app).
 - Get your LeadGenius API key: in the LeadGenius app, open Settings → API, then create or copy your API key.
 - HubSpot account: you need a HubSpot account.
 - Get your HubSpot access token: in HubSpot, open **Settings > Integrations > Private Apps**, create a private app with the scopes listed in §2, then copy its access token.

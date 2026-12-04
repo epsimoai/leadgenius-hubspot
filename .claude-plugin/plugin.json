@@ -1,0 +1,12 @@
+{
+  "name": "leadgenius-hubspot",
+  "description": "Import, sync and export LeadGenius leads and companies into HubSpot with the HubSpot v3 APIs, including schema setup and primary associations.",
+  "version": "1.1.0",
+  "author": {
+    "name": "Epsimo AI",
+    "url": "https://epsimoai.com"
+  },
+  "homepage": "https://app.leadgenius.app",
+  "repository": "https://github.com/epsimoai/leadgenius-hubspot",
+  "license": "MIT"
+}
